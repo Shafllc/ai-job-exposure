@@ -452,7 +452,7 @@ with tab_trust:
         a.dataframe(pd.DataFrame(stab['table']).T.fillna(0).astype(int), width='stretch')
         b.markdown('**Hand labels (rows) vs. model (columns)**')
         b.dataframe(pd.DataFrame(hand['morris_vs_prototype']['table']).T.fillna(0).astype(int), width='stretch')
-        style = {k: v for k, v in checks['style_check'].items() if k != 'daniel_style_counts'}
+        style = checks['style_check']
         st.markdown('**Label mix by writing style**')
         st.dataframe((pd.DataFrame(style).T[LABELS] * 100).round(0).astype(int).astype(str) + '%', width='stretch')
         st.caption(checks['random_forest']['note'])
