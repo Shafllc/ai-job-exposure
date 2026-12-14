@@ -329,7 +329,7 @@ with tab_sector:
         y=alt.Y('sector:N', sort='-x', title=None, axis=alt.Axis(labelLimit=260, labelOverlap=False)),
         color=color_scale(alt.Legend(orient='bottom', title='Most common label')),
         tooltip=['sector', 'postings', 'Score', alt.Tooltip('label:N', title='Most common label')])
-    st.altair_chart(bars.properties(height=max(220, 26 * len(s))), width='stretch')
+    st.altair_chart(bars.properties(height=max(120, 30 * len(s))), width="stretch")
 
     sector = st.selectbox('Look closer at a sector', s.sort_values('Score', ascending=False)['sector'])
     if sector:
