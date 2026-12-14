@@ -55,12 +55,6 @@
         }
       }
     },
-    "morris_vs_daniel_draft": {
-      "n": 30,
-      "agree": 0.933,
-      "kappa": 0.85,
-      "note": "Daniel's sheet is an AI-assisted draft he still has to review, so this is not yet human-to-human agreement."
-    },
     "morris_notes": [
       "Social Security advisor: the rule gave \"augmented\", but the personal touch makes it feel resistant.",
       "Computer Scientist and Structural Engineer postings had too little task detail to judge.",
@@ -85,11 +79,6 @@
       "augmented": 0.67,
       "exposed": 0.01,
       "resistant": 0.33
-    },
-    "daniel_style_counts": {
-      "high": 13,
-      "medium": 18,
-      "low": 29
     }
   }
 }

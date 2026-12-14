@@ -3,7 +3,7 @@
   "postings_listed_from": "2024-04-05",
   "postings_listed_to": "2024-04-20",
   "postings_labeled": 300,
-  "trial": true,
+  "trial": false,
   "indeed_data_through": "2026-11-13",
   "trend_measured_from": "2024-04-18",
   "market_change_pct": -10.3,
@@ -60,5 +60,5 @@
     "Software Development",
     "Therapy"
   ],
-  "note": "Trial version: 300 random postings from the Kaggle file, labeled by gpt-oss-120b on Groq with prompt v1 (run by Brian on Dec 1, 2026), checked against hand labels from the team."
+  "note": "Final version: 300 random postings from the Kaggle file, labeled by gpt-oss-120b on Groq with prompt v1 (run by Brian on Dec 1, 2026), checked against hand labels from the team."
 }
