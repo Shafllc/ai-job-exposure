@@ -1,0 +1,95 @@
+{
+  "llm_run": {
+    "postings": 300,
+    "model": "gpt-oss-120b (Groq)",
+    "mix": {
+      "exposed": 0.003,
+      "augmented": 0.64,
+      "resistant": 0.357
+    }
+  },
+  "stability": {
+    "n": 100,
+    "same_label": 0.78,
+    "kappa": 0.36,
+    "table": {
+      "Prompt v1: augmented": {
+        "augmented": 68,
+        "resistant": 4
+      },
+      "Prompt v1: exposed": {
+        "augmented": 1,
+        "resistant": 0
+      },
+      "Prompt v1: resistant": {
+        "augmented": 17,
+        "resistant": 10
+      }
+    }
+  },
+  "random_forest": {
+    "macro_f1": 0.66,
+    "note": "TF-IDF + Random Forest trained on the LLM labels, 5-fold CV (exposed left out: only 1 posting). Top words are generic posting language such as \"proficient microsoft\", \"strong interpersonal\", \"ideal candidate\", \"office suite\"."
+  },
+  "hand_check": {
+    "labeled_by_morris": 30,
+    "morris_vs_prototype": {
+      "n": 30,
+      "agree": 0.667,
+      "kappa": 0.43,
+      "table": {
+        "Hand label: augmented": {
+          "augmented": 13,
+          "exposed": 6,
+          "resistant": 3
+        },
+        "Hand label: exposed": {
+          "augmented": 0,
+          "exposed": 1,
+          "resistant": 0
+        },
+        "Hand label: resistant": {
+          "augmented": 1,
+          "exposed": 0,
+          "resistant": 6
+        }
+      }
+    },
+    "morris_vs_daniel_draft": {
+      "n": 30,
+      "agree": 0.933,
+      "kappa": 0.85,
+      "note": "Daniel's sheet is an AI-assisted draft he still has to review, so this is not yet human-to-human agreement."
+    },
+    "morris_notes": [
+      "Social Security advisor: the rule gave \"augmented\", but the personal touch makes it feel resistant.",
+      "Computer Scientist and Structural Engineer postings had too little task detail to judge.",
+      "Embryologist: hard to rate without domain knowledge."
+    ]
+  },
+  "ai_mentions": {
+    "keyword_share": 0.037,
+    "of_keyword_hits": {
+      "company_only": 0.55,
+      "none": 0.27,
+      "build_ai": 0.18
+    }
+  },
+  "style_check": {
+    "high AI-style": {
+      "augmented": 0.61,
+      "exposed": 0.0,
+      "resistant": 0.39
+    },
+    "low AI-style": {
+      "augmented": 0.67,
+      "exposed": 0.01,
+      "resistant": 0.33
+    },
+    "daniel_style_counts": {
+      "high": 13,
+      "medium": 18,
+      "low": 29
+    }
+  }
+}

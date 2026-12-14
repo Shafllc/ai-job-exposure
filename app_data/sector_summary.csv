@@ -1,37 +1,41 @@
 sector,postings,share_exposed,share_augmented,share_resistant,avg_exposure_score,share_ai_in_duties,top_skills,postings_change_pct,vs_market_pts
-Accounting,3,0.667,0.333,0.0,0.758,0.0,"fp&a, financial modeling, budgeting, forecasting, excel, accounting, financial reporting, real estate accounting",-10.937,-0.205
-Administrative Assistance,5,0.6,0.2,0.2,0.64,0.0,"office management, hr administration, accounts payable, invoicing, crm, scheduling, hr onboarding, vendor management",-23.841,-13.11
-Architecture,1,0.0,1.0,0.0,0.375,0.0,"revit, autocad, architectural design, construction documentation, sketching",-15.458,-4.727
-Arts & Entertainment,1,0.0,0.0,1.0,0.167,0.0,"music leadership, worship planning, team mentoring",-2.482,8.249
-Banking & Finance,5,0.6,0.0,0.4,0.567,0.0,"trade review, finra compliance, supervision, securities, equity capital markets, institutional sales, series 7, loan processing",10.242,20.974
-Civil Engineering,2,0.0,1.0,0.0,0.584,0.0,"structural design, structural analysis, seismic retrofit, pe license, fire sprinkler design, autocad, building codes",-13.786,-3.054
-Cleaning & Sanitation,1,0.0,0.0,1.0,0.0,0.0,"window cleaning, ladder safety, power washing, customer service",-9.607,1.124
-Construction,1,0.0,1.0,0.0,0.5,0.0,"home inspection, trec license, report writing, driving",-4.551,6.18
-Customer Service,3,1.0,0.0,0.0,0.819,0.0,"customer service, data entry, order entry, quotations, shop drawings, product knowledge, reservations, scheduling",-6.061,4.67
-Data & Analytics,1,0.0,1.0,0.0,0.667,1.0,"data analysis, predictive modeling, visualization, excel",-12.458,-1.726
-Dental,1,0.0,0.0,1.0,0.333,0.0,"dental hygiene, patient care, scheduling",-18.25,-7.519
-Education & Instruction,4,0.0,0.25,0.75,0.24,0.0,"swim instruction, cpr certification, scheduling, montessori, early childhood education, classroom management, student advising, budgeting",-25.38,-14.649
-Food Preparation & Service,2,0.0,0.0,1.0,0.062,0.0,"fine dining service, team leadership, guest relations, restaurant operations, staff supervision, customer service",-14.363,-3.632
-Hospitality & Tourism,2,0.0,0.0,1.0,0.25,0.0,"service standards, training, restaurant operations, leadership, event setup, scheduling, audio-visual, hospitality",-19.261,-8.53
-"IT Infrastructure, Operations & Support",1,0.0,1.0,0.0,0.625,0.0,"technical support, wireless networks, web applications, rfp support",-14.584,-3.853
-IT Systems & Solutions,2,0.0,1.0,0.0,0.646,0.0,"computer system validation, labware lims, test protocols, gxp, oracle financials, erp, consulting, training",-3.005,7.726
-Installation & Maintenance,6,0.0,0.0,1.0,0.181,0.0,"maintenance, hvac, refrigeration, installation, inspections, construction safety, general labor, landscaping",-5.863,4.868
-Insurance,2,0.5,0.5,0.0,0.666,0.0,"social security, retirement planning, client advising, phone communication, customer service, insurance policies, communication, computer skills",-3.317,7.414
-Legal,5,0.4,0.6,0.0,0.642,0.0,"litigation, civil litigation, corporate law, m&a, contract drafting, due diligence, negotiation, estate planning",-2.912,7.819
-Loading & Stocking,1,0.0,0.0,1.0,0.0,0.0,"moving, heavy lifting, customer service, driving",-3.822,6.909
-Logistic Support,1,1.0,0.0,0.0,0.875,0.0,"demand planning, forecasting, inventory management, scheduling",3.957,14.688
-Management,5,0.0,0.2,0.8,0.308,0.0,"operations management, leadership, budgeting, program management, small business counseling, partnerships, grant reporting, warehouse",-7.164,3.567
-Marketing,7,0.429,0.571,0.0,0.693,0.0,"graphic design, social media, content creation, adobe creative cloud, indesign, microsoft office, organization, digital marketing",-3.411,7.32
-Media & Communications,3,0.667,0.333,0.0,0.694,0.0,"event production, creative direction, project management, content writing, editing, editorial calendar, newsletter production, blog writing",-19.684,-8.953
-Medical Technician,1,0.0,1.0,0.0,0.5,0.0,"dental cad/cam, implant design, prescription review",-12.919,-2.188
-Nursing,2,0.0,0.0,1.0,0.312,0.0,"patient assessment, registered nurse, long-term care, medication administration, emergency nursing, patient education, documentation",-15.107,-4.376
-Personal Care & Home Health,1,0.0,0.0,1.0,0.333,0.0,"coaching, customer service, sales, health and wellness",5.767,16.498
-Pharmacy,1,0.0,1.0,0.0,0.5,0.0,"pharmacy management, staff supervision, budgeting, drug interactions",-11.049,-0.318
-Physicians & Surgeons,1,0.0,1.0,0.0,0.5,0.0,"primary care, patient examination, diagnosis, prescribing",7.455,18.186
-Production & Manufacturing,3,0.667,0.0,0.333,0.653,0.0,"production planning, scheduling, erp, manufacturing, quality assurance, brc audits, food safety, supplier documentation",1.682,12.413
-Retail,1,0.0,1.0,0.0,0.5,0.0,"showroom sales, design consultation, customer service",-18.366,-7.635
-Sales,9,0.0,0.667,0.333,0.394,0.0,"relationship building, event staffing, lead generation, english, mandarin, sales leadership, wholesaler management, beverage industry",0.2,10.931
-Scientific Research & Development,1,0.0,0.0,1.0,0.125,0.0,"embryology, ivf, icsi, micromanipulation, laboratory",-16.173,-5.442
-Social Science,1,0.0,1.0,0.0,0.5,0.0,"urban planning, research, report writing, data analysis",-27.391,-16.66
-Software Development,3,0.0,1.0,0.0,0.653,0.0,"software development, mobile apps, security, php, object-oriented programming, e-commerce platforms, debugging, full-stack development",15.263,25.994
-Therapy,4,0.0,0.0,1.0,0.292,0.0,"respiratory care, pediatrics, patient assessment, ventilator management, applied behavior analysis, functional assessment, behavior support plans, supervision",5.406,16.137
+Accounting,8,0.0,1.0,0.0,0.438,0.0,"general ledger, financial reporting, sox compliance, process improvement, gaap, excel, advanced excel, power bi",-9.913,0.426
+Administrative Assistance,11,0.091,0.818,0.091,0.489,0.0,"communication, organization, microsoft_office, customer_service, data entry, customer service, multitasking, travel coordination",-22.999,-12.66
+Architecture,2,0.0,1.0,0.0,0.4,0.0,".net core, aws lambda, domain‑driven design, cloud‑native architecture, platform integration, team leadership, saas, microservices",-15.203,-4.864
+Arts & Entertainment,1,0.0,1.0,0.0,0.5,0.0,"maya, motion capture cleanup, animation, unreal engine, character animation",-2.091,8.248
+Banking & Finance,7,0.0,0.571,0.429,0.293,0.0,"financial reporting, budgeting, compliance, team leadership, data processing, python, sql, optimization",9.836,20.176
+Civil Engineering,1,0.0,1.0,0.0,0.3,0.0,"civil engineering design, cad, gis, project management, construction inspection, regulatory compliance, budgeting, leadership",-13.345,-3.006
+Cleaning & Sanitation,3,0.0,0.0,1.0,0.067,0.0,"communication, teamwork, time management, cleaning, equipment_maintenance, patient_care, infection_control, safety_compliance",-9.469,0.87
+Community & Social Service,7,0.0,0.714,0.286,0.346,0.0,"communication, case_management, counseling, crisis_intervention, advocacy, intake_referral, agency_coordination, microsoft_office",-21.203,-10.864
+Construction,7,0.0,0.571,0.429,0.269,0.0,"team leadership, procore, communication, safety compliance, traffic control planning, cost estimating, field inspection equipment operation, project coordination",-4.378,5.961
+Customer Service,7,0.0,1.0,0.0,0.389,0.0,"communication, data entry, customer service, customer communication, scheduling, sales, marketing, conflict resolution",-5.944,4.395
+Data & Analytics,11,0.0,1.0,0.0,0.405,0.182,"python, sql, statistical analysis, data analysis, spatial analysis, forecasting, data visualization, git",-12.396,-2.056
+Dental,2,0.0,0.0,1.0,0.1,0.0,"communication, patient_care, infection_control, radiography, intraoral_scanning, denture_relining, charting, teamwork",-18.179,-7.84
+Driving,1,0.0,0.0,1.0,0.1,0.0,"class b cdl, airbrake endorsement, route navigation, proof of delivery, handheld device operation, dot compliance, heavy lifting, customer service",-21.446,-11.106
+Education & Instruction,7,0.0,0.571,0.429,0.284,0.0,"communication, collaboration, project management, leadership, assessment design, student support, google educational platform, lms administration",-25.39,-15.051
+Electrical Engineering,6,0.0,0.833,0.167,0.303,0.0,"matlab, python, c++, c, embedded firmware, altium, oscilloscope, logic analyzer",15.376,25.716
+Food Preparation & Service,1,0.0,0.0,1.0,0.1,0.0,"customer_service, communication, organization, attention_to_detail, teamwork, food_preparation, sanitation, inventory_management",-13.641,-3.301
+Hospitality & Tourism,8,0.0,0.625,0.375,0.305,0.0,"customer service, food preparation, guest service, inventory control, communication, cash handling, leadership, budgeting",-18.532,-8.193
+Human Resources,9,0.0,0.778,0.222,0.352,0.0,"benefits administration, vendor management, compliance, relationship_building, communication, interviewing, 401k knowledge, employee communication",1.266,11.605
+IT Systems & Solutions,10,0.0,0.9,0.1,0.383,0.1,"sql, vpn, troubleshooting, business analysis, openshift, azure, aws, kubernetes",-2.872,7.467
+Industrial Engineering,5,0.0,1.0,0.0,0.4,0.0,"lean manufacturing, gd&t, eddy current, radiography, paut, utsw, safety compliance, ndt certification",21.639,31.978
+Installation & Maintenance,1,0.0,1.0,0.0,0.3,0.0,"rapport_building, ladder_work, heavy_lifting, driver_license, customer_education, equipment_installation, troubleshooting, safety_compliance",-5.657,4.682
+Insurance,8,0.0,1.0,0.0,0.379,0.0,"communication, negotiation, customer service, python, team leadership, microsoft powerpoint, microsoft excel, p&c license",-3.089,7.25
+Legal,5,0.0,0.8,0.2,0.3,0.0,"legal research, litigation, case management, client counseling, investigation, report writing, presentation skills, smartsheet",-2.718,7.621
+Logistic Support,11,0.0,0.364,0.636,0.28,0.0,"safety_compliance, inventory_management, forklift_operation, communication, quality_control, leadership, teamwork, logistics coordination",4.225,14.564
+Management,7,0.0,0.857,0.143,0.319,0.0,"leadership, problem solving, analytical thinking, communication, research, operations management, project management, collaboration",-6.493,3.847
+Marketing,6,0.0,0.833,0.167,0.388,0.0,"branding, communication, negotiation, data analysis, after effects, email/sms campaigns, apparel design, manufacturer collaboration",-3.458,6.881
+Mechanical Engineering,5,0.0,0.4,0.6,0.24,0.0,"preventive maintenance, project management, solidworks, hydraulic systems, air brake systems, safety inspections, equipment overhaul, fleet focus computer",25.592,35.932
+Media & Communications,3,0.0,0.667,0.333,0.367,0.0,"video production, editorial direction, live show production, team management, content scheduling, seo, sports knowledge, coaching",-19.251,-8.912
+Medical Information,5,0.0,0.8,0.2,0.355,0.0,"data entry, medical terminology, life sciences knowledge, project coordination, content management, team leadership, performance metrics, customer support",-22.076,-11.736
+Medical Technician,11,0.0,0.091,0.909,0.152,0.0,"teamwork, communication, documentation, customer service, patient care, phlebotomy, patient positioning, vital signs monitoring",-12.594,-2.255
+Nursing,19,0.0,0.368,0.632,0.189,0.0,"patient assessment, patient care, communication, medication administration, patient education, documentation, teamwork, ehr documentation",-14.849,-4.509
+Physicians & Surgeons,1,0.0,1.0,0.0,0.375,0.0,"dental exam, diagnosis, anesthesia, preventive care, patient education, communication, problem solving, technology proficiency",7.636,17.976
+Production & Manufacturing,12,0.0,0.333,0.667,0.233,0.0,"basic math, project management, safety compliance, attention to detail, gmp compliance, communication, physical stamina, material handling",1.752,12.092
+Project Management,4,0.0,1.0,0.0,0.375,0.0,"project management, stakeholder communication, salesforce, teamwork, training delivery, process improvement, documentation, iso compliance",1.683,12.022
+Retail,23,0.0,0.348,0.652,0.216,0.0,"customer service, communication, sales, inventory management, merchandising, visual merchandising, teamwork, safety compliance",-17.31,-6.971
+Sales,22,0.0,0.727,0.273,0.324,0.0,"communication, negotiation, relationship building, prospecting, market analysis, customer relationship management, customer_service, sales",0.571,10.91
+Scientific Research & Development,6,0.0,0.5,0.5,0.279,0.0,"cgmp compliance, microbiological testing, lims data management, sterile technique, culture identification, trend analysis, validation support, laboratory safety",-15.719,-5.38
+Security & Public Safety,3,0.0,0.333,0.667,0.325,0.0,"leadership, incident investigation, client_relationships, talent_development, financial_management, negotiation, performance_management, security_operations",-7.824,2.516
+Software Development,19,0.0,0.895,0.105,0.389,0.053,"java, docker, aws, javascript, agile, ci/cd, microservices, distributed systems",15.344,25.684
+Therapy,4,0.0,0.25,0.75,0.225,0.0,"treatment planning, documentation, addiction counseling, group therapy, individual therapy, family therapy, case management coordination, outreach education",5.468,15.808

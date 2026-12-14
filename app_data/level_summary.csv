@@ -1,0 +1,7 @@
+formatted_experience_level,postings,share_exposed,share_augmented,share_resistant,avg_exposure_score,share_ai_in_duties,top_skills
+Associate,19,0,0.737,0.263,0.345,0.0,"communication, negotiation, python, microsoft office, collaboration, excel, sql, compliance"
+Director,11,0,0.727,0.273,0.366,0.0,"leadership, data analysis, stakeholder communication, communication, regulatory compliance, project management, budgeting, customer support"
+Entry level,85,0,0.424,0.576,0.25,0.012,"communication, customer service, teamwork, sales, documentation, merchandising, inventory management, physical stamina"
+Executive,4,0,0.75,0.25,0.333,0.25,"team leadership, negotiation, strategic sourcing, cost reduction, analytical skills, leadership, supplier relationship management, procurement software"
+Internship,2,0,0.5,0.5,0.2,0.0,"meter inspection, meter programming, bench testing, calibration, hand tools, schematic reading, communication device installation, microsoft office"
+Mid-Senior level,103,0,0.748,0.252,0.327,0.019,"communication, leadership, project management, customer service, team leadership, java, budgeting, negotiation"
