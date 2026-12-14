@@ -1,14 +1,22 @@
-# AI Job Exposure Explorer (trial prototype)
+# AI Job Exposure Explorer
 
-How exposed are today's jobs to AI? This app labels job postings as **exposed**, **augmented**, or **resistant** to AI, shows how much the label varies inside each sector and role, and compares exposure with how hiring has changed since the postings were collected.
+**Which jobs, and which parts of them, are most likely to change because of AI, and what should people and employers do about it?**
+
+Most of what people hear about AI and jobs is broad headlines like "X% of jobs at risk." This app looks at real job postings instead: it breaks each posting into its main tasks, rates which ones AI can do, can help with, or leaves to people, and shows the result by job, sector and experience level. It is built for students and job seekers deciding what to study or apply for, career advisors, and HR and workforce planners deciding where to reskill or hire.
 
 **Live app:** https://ai-job-exposure.streamlit.app
 
-> **Prototype.** It runs on sample data: the first 100 postings of the Kaggle file (93 after cleaning), listed April 5–19, 2024, labeled by Claude following our labeling prompt (v1). The trial run will relabel a random sample with an LLM through the Groq API, using the notebook in our team folder.
+## What you can do
+
+- **Look up a job.** Type a job title (for example "accountant" or "nurse"). The app finds the most similar postings using text similarity (TF-IDF) and shows a plain-English verdict, an AI exposure score from 0 to 100, which tasks AI can do, help with, or leave to people, the skills employers ask for, and whether that sector is still hiring.
+- **Compare sectors.** Exposure by sector, exposure vs. hiring since 2024 (Indeed), and entry-level vs. senior postings.
+- **Check a job posting.** Paste any posting. A quick estimate from the most similar postings works right away; a full task-by-task analysis runs if a `GROQ_API_KEY` is set in the app's secrets.
+- **How reliable is this?** Prompt stability, hand-label checks, a Random Forest baseline, and the writing-style check.
+- **About.** How labels work, how AI mentions have grown since our data, and the limits.
 
 ## How a posting is labeled
 
-The model lists the job's 3–6 main tasks and rates each one: *AI can do it*, *AI can help*, or *needs a person*. A fixed rule (not the model) turns the ratings into a label:
+An LLM (`gpt-oss-120b` on Groq) lists the job's 3 to 6 main tasks and rates each one: *AI can do it*, *AI can help*, or *needs a person*. A fixed rule, not the model, turns the ratings into a label:
 
 | Rule, checked in order | Label |
 |---|---|
@@ -16,28 +24,25 @@ The model lists the job's 3–6 main tasks and rates each one: *AI can do it*, *
 | Half or more of the tasks AI can do | Exposed |
 | Everything else | Augmented |
 
-The **exposure score** (0 to 1) is (tasks AI can do + half of the tasks AI can help) / all tasks.
-
-## What the app shows
-
-- **Overview:** the overall label mix, and each sector's exposure score against its hiring change compared with the whole market (Indeed).
-- **Explore a role:** the number of postings, the label mix, top skills, the sector's hiring trend, and example postings with their task ratings.
-- **Check a job posting:** paste a posting to label it (needs a `GROQ_API_KEY` in the app's secrets).
-- **How it works:** label definitions, the AI-mention trend, and limits. "Last built on" is shown at the top of every page.
+The **AI exposure score** is the share of tasks AI can do plus half of the tasks it can help with, shown from 0 to 100.
 
 ## Data
 
-- Kaggle, [LinkedIn Job Postings (2023–2024)](https://www.kaggle.com/datasets/arshkon/linkedin-job-postings), arshkon.
+- 300 random postings from Kaggle, [LinkedIn Job Postings (2023–2024)](https://www.kaggle.com/datasets/arshkon/linkedin-job-postings) (listed April 2024).
 - Indeed Hiring Lab [AI Tracker](https://github.com/hiring-lab/ai-tracker) and [Job Postings Index by sector](https://github.com/hiring-lab/job_postings_tracker), CC BY 4.0.
 
 ## Files
 
 - `app.py`: the Streamlit app
-- `app_data/`: files written by the pipeline notebook (labeled postings, sector summary, Indeed AI share, build info with the prompt)
+- `.streamlit/config.toml`: theme
+- `app_data/`: files written by our pipeline notebook (labeled postings, sector and experience-level summaries, Indeed AI share, build info with the prompt, reliability checks)
 - `requirements.txt`
 
 ## Limits
 
-- **Selection:** postings only show jobs that are still being hired. Roles that AI already reduced may be missing, so the most affected jobs can look less exposed.
-- **AI-written postings:** many postings are written with AI tools. Labels come from tasks, not wording, and AI in the job duties is counted separately from AI in company boilerplate.
-- **Snapshot:** labels reflect the posting dates shown in the app.
+- **Selection:** postings only show jobs that are still being hired, so roles AI already reduced may be missing.
+- **AI-written postings:** labels come from tasks, not wording, and AI in the job duties is counted separately from AI in company boilerplate.
+- **Snapshot:** labels reflect April 2024 postings; the build date is shown in the app.
+- **Sample size:** 300 postings, so small groups are rough; the app warns when a group is small.
+
+Team: Muhammad, Morris, Daniel, Brian.
